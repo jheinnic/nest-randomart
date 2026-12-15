@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "es2017",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "paths": {
+      "@jchptf/coroutines": [
+        "libs/coroutines/src"
+      ],
+      "@jchptf/coroutines/*": [
+        "libs/coroutines/src/*"
+      ],
+      "@jchptf/isaac": [
+        "libs/isaac/src"
+      ],
+      "@jchptf/isaac/*": [
+        "libs/isaac/src/*"
+      ],
+      "@jchptf/ngrams": [
+        "libs/ngrams/src"
+      ],
+      "@jchptf/ngrams/*": [
+        "libs/ngrams/src/*"
+      ],
+      "@jchptf/randomart": [
+        "libs/randomart/src"
+      ],
+      "@jchptf/randomart/*": [
+        "libs/randomart/src/*"
+      ]
+    }
+  }
+}

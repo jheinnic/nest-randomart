@@ -1,0 +1,75 @@
+{
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/admintool/src",
+  "monorepo": true,
+  "root": "apps/admintool",
+  "compilerOptions": {
+    "webpack": true,
+    "tsConfigPath": "apps/admintool/tsconfig.app.json"
+  },
+  "projects": {
+    "admintool": {
+      "type": "application",
+      "root": "apps/admintool",
+      "entryFile": "main",
+      "sourceRoot": "apps/admintool/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/admintool/tsconfig.app.json"
+      }
+    },
+    "gallery": {
+      "type": "application",
+      "root": "apps/gallery",
+      "entryFile": "main",
+      "sourceRoot": "apps/gallery/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/gallery/tsconfig.app.json"
+      }
+    },
+    "coroutines": {
+      "type": "library",
+      "root": "libs/coroutines",
+      "entryFile": "index",
+      "sourceRoot": "libs/coroutines/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/coroutines/tsconfig.lib.json"
+      }
+    },
+    "isaac": {
+      "type": "library",
+      "root": "libs/isaac",
+      "entryFile": "index",
+      "sourceRoot": "libs/isaac/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/isaac/tsconfig.lib.json"
+      }
+    },
+    "ngrams": {
+      "type": "library",
+      "root": "libs/ngrams",
+      "entryFile": "index",
+      "sourceRoot": "libs/ngrams/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/ngrams/tsconfig.lib.json"
+      }
+    },
+    "painter": {
+      "type": "application",
+      "root": "apps/painter",
+      "entryFile": "main",
+      "sourceRoot": "apps/painter/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/painter/tsconfig.app.json"
+      }
+    },
+    "randomart": {
+      "type": "library",
+      "root": "libs/randomart",
+      "entryFile": "index",
+      "sourceRoot": "libs/randomart/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/randomart/tsconfig.lib.json"
+      }
+    }
+  }
+}
